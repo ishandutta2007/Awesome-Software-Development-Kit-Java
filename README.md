@@ -78,9 +78,9 @@ The **Java SDK/JDK market** is estimated at **$8.2B+ annually** (2024) spanning 
 
 ## ⭐ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each entry includes a live star badge linking to the stargazers page.*
+*Sorted by GitHub_Stars (descending). Each entry includes a live Stars_Badge linking to the stargazers page.*
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Apache Maven Stars](https://img.shields.io/github/stars/apache/maven?style=social&label=Stars&color=white)](https://github.com/apache/maven/stargazers) | **[Apache Maven](https://github.com/apache/maven)** | Industry-standard build automation, dependency resolution, and project management for Java ecosystem |
 | [![Gradle Stars](https://img.shields.io/github/stars/gradle/gradle?style=social&label=Stars&color=white)](https://github.com/gradle/gradle/stargazers) | **[Gradle Build Tool](https://github.com/gradle/gradle)** | High-performance build system with incremental builds, Kotlin/Groovy DSLs, JVM toolchain auto-provisioning |
